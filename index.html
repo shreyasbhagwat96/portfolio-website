@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shreyas Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <header>
+        <nav>
+            <h1>Portfolio Website</h1>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+        <img src="profile.jpg" class="profile-img">
+         <h2 id="typing"></h2>
+     <p>
+                B.Tech Student | Web Developer | AI Enthusiast
+            </p>
+
+            <a href="projects.html" class="btn">
+                Explore Projects
+            </a>
+            <a href="https://github.com/shreyasbhagwat96" target="_blank" class="github-btn">
+
+    Visit GitHub
+
+</a>
+
+        </div>
+
+    </section>
+
+    <!-- Cards -->
+
+    <section class="cards-section">
+
+        <a href="about.html" class="card">
+            <h3>About Me</h3>
+
+            <p>
+                Know more about my education, internship and interests.
+            </p>
+        </a>
+
+        <a href="skills.html" class="card">
+            <h3>Skills</h3>
+
+            <p>
+                Explore my technical skills and development experience.
+            </p>
+        </a>
+
+        <a href="projects.html" class="card">
+            <h3>Projects</h3>
+
+            <p>
+                Check out my portfolio projects and web applications.
+            </p>
+        </a>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+        <p>© 2026 Shreyas Bhagwat | Portfolio Website</p>
+    </footer>
+<script>
+
+const text = `Hi, I'm Shreyas — A Web Developer
+Building Modern Digital Experiences`;
+
+let index = 0;
+
+function typeText(){
+
+    if(index < text.length){
+
+        if(text.charAt(index) === "\n"){
+
+            document.getElementById("typing").innerHTML += "<br>";
+        }
+
+        else{
+
+            document.getElementById("typing").innerHTML += text.charAt(index);
+        }
+
+        index++;
+
+        setTimeout(typeText, 45);
+    }
+
+    else{
+
+        let finalText = document.getElementById("typing").innerHTML;
+
+        finalText = finalText.replace(
+            "Shreyas",
+            "<span class='purple-name'>Shreyas</span>"
+        );
+
+        document.getElementById("typing").innerHTML = finalText;
+    }
+}
+
+typeText();
+
+</script>
+
+</body>
+
+</html>
